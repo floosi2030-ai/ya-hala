@@ -1,0 +1,6 @@
+{
+  "name": "YA HALA – Restaurant Marocain Meknès",
+  "description": "Site officiel du restaurant YA HALA dans la Médina de Meknès, Maroc. Cuisine marocaine traditionnelle en français, arabe et anglais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

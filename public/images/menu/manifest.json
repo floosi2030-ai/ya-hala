@@ -1,0 +1,15 @@
+{
+  "restaurant": "YA HALA — Meknes, Morocco",
+  "policy": "Illustrative AI-generated culinary photography for signature dishes; clearly labeled and never presented as actual photographs of YA HALA.",
+  "menuImages": [
+    { "dishId": "chicken-tagine", "path": "/images/menu/chicken-tagine.webp", "status": "generated_webp" },
+    { "dishId": "meat-tagine", "path": "/images/menu/beef-and-prune-tagine.webp", "status": "generated_webp" },
+    { "dishId": "couscous", "path": "/images/menu/moroccan-couscous.webp", "status": "generated_webp" },
+    { "dishId": "pastilla", "path": "/images/menu/moroccan-pastilla.webp", "status": "generated_webp" },
+    { "dishId": "zaalouk", "path": "/images/menu/zaalouk.webp", "status": "generated_webp" },
+    { "dishId": "mint-tea", "path": "/images/menu/moroccan-mint-tea.webp", "status": "generated_webp" },
+    { "dishId": "homemade-bread", "path": "/images/menu/homemade-moroccan-bread.webp", "status": "pending_next_batch" },
+    { "dishId": "orange-juice", "path": "/images/menu/fresh-orange-juice.webp", "status": "pending_next_batch" },
+    { "dishId": "desserts-placeholder", "path": "/images/menu/moroccan-desserts.webp", "status": "pending_official_menu" }
+  ]
+}

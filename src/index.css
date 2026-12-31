@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta: #A85130;
+  --color-terracotta-dark: #8A4024;
+  --color-olive: #535E3A;
+  --color-olive-dark: #3F482B;
+  --color-cream: #F5EFE4;
+  --color-paper: #FBF8F3;
+  --color-linen: #EBE1D2;
+  --color-beige: #E2D4C0;
+  --color-espresso: #2A1E19;
+  --color-ink-muted: #5A473C;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-arabic-display: "Amiri", Georgia, serif;
+  --font-arabic-body: "Tajawal", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5EFE4;
+    color: #2A1E19;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F5EFE4;
+    color: #2A1E19;
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic-body);
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3,
+  html[lang="ar"] h4,
+  html[lang="ar"] .font-serif-display {
+    font-family: var(--font-arabic-display);
+    letter-spacing: 0 !important;
+    line-height: 1.32;
+  }
+
+  html[lang="ar"] p,
+  html[lang="ar"] li {
+    line-height: 1.72;
+  }
+
+  ::selection {
+    background-color: rgba(168, 81, 48, 0.2);
+    color: #2A1E19;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.zellige-subtle {
+  background-image: url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F6F0E6' stroke-opacity='0.06' stroke-width='0.75'%3E%3Cpath d='M44 0L55 33L88 44L55 55L44 88L33 55L0 44L33 33Z'/%3E%3Crect x='30' y='30' width='28' height='28' transform='rotate(45 44 44)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 88px 88px;
+}
+
+.zellige-hairline {
+  background-image: url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%232A1E19' stroke-opacity='0.04' stroke-width='0.75'%3E%3Cpath d='M44 0L55 33L88 44L55 55L44 88L33 55L0 44L33 33Z'/%3E%3Crect x='30' y='30' width='28' height='28' transform='rotate(45 44 44)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 88px 88px;
+}
+
+.menu-leader {
+  flex: 1 1 auto;
+  min-width: 1.5rem;
+  border-bottom: 1px dotted rgba(42, 30, 25, 0.25);
+  transform: translateY(-0.3em);
+}
+
+.card-restaurant {
+  background-color: #FBF8F3;
+  border: 1px solid rgba(42, 30, 25, 0.09);
+  box-shadow: 0 1px 2px rgba(42, 30, 25, 0.04), 0 6px 18px -12px rgba(42, 30, 25, 0.14);
+}
+
+.page-enter {
+  animation: pageEnter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-enter {
+  animation: drawerEnter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes drawerEnter {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+[dir="rtl"] .drawer-enter {
+  animation: drawerEnterRtl 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes drawerEnterRtl {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
